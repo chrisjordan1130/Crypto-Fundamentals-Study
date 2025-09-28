@@ -1,2 +1,15 @@
-# Crypto-Fundamentals-Study
-Crypto-Fundamentals-Study
+# Crypto Fundamentals Study (区块链基础研究)
+
+本仓库用于记录我对密码学、区块链底层技术和核心协议的理解。
+
+本仓库旨在：
+1. 深入学习分布式账本和共识机制（例如 PoW/PoS）。
+2. 追踪重要的黑客松活动和创新项目。
+
+---
+
+## 🔬 查看每日研究笔记
+
+所有最新的研究和理论笔记都记录在以下文件中：
+
+**👉 点击这里查看 [LINKS.md](./LINKS.md)**
